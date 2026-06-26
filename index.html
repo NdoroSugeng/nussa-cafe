@@ -16,8 +16,10 @@
     <meta property="og:type" content="website" />
 
     <title>Nussa Cafe & Eatery</title>
-    <!-- Ikon sementara <title> -->
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+
+    <!-- Favicon sementara -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -49,17 +51,26 @@
         <!-- Nav Links — Desktop -->
         <nav class="navbar__nav" id="navMenu" aria-label="Menu utama">
           <ul class="navbar__nav-list">
-            <li><a href="#menu" class="navbar__nav-link">Menu</a></li>
-            <li><a href="#about" class="navbar__nav-link">Tentang Kami</a></li>
-            <li><a href="#promo" class="navbar__nav-link">Promo</a></li>
-            <li><a href="#location" class="navbar__nav-link">Lokasi</a></li>
+            <li><a href="#menu" class="navbar__nav-link" data-i18n="nav.menu">Menu</a></li>
+            <li><a href="#about" class="navbar__nav-link" data-i18n="nav.about">Tentang Kami</a></li>
+            <li><a href="#promo" class="navbar__nav-link" data-i18n="nav.promo">Promo</a></li>
+            <li><a href="#location" class="navbar__nav-link" data-i18n="nav.location">Lokasi</a></li>
           </ul>
         </nav>
 
         <!-- CTA Button -->
-        <a href="#menu" class="btn btn-primary navbar__cta">
+        <a href="#menu" class="btn btn-primary navbar__cta" data-i18n="nav.cta">
           Pesan Sekarang
         </a>
+
+        <!-- Language Toggle -->
+        <button
+          class="lang-toggle"
+          id="langToggle"
+          aria-label="Ganti bahasa"
+        >
+          🌐 EN
+        </button>
 
         <!-- Hamburger Button — Mobile Only -->
         <button
@@ -79,1005 +90,1045 @@
 
     <main>
 
-  <!-- ========================
-       HERO SECTION
-  ========================= -->
-  <section class="hero" id="home">
-    <div class="container hero__container">
+      <!-- ========================
+           HERO SECTION
+      ========================= -->
+      <section class="hero" id="home">
+        <div class="container hero__container">
 
-      <!-- Kiri: Content -->
-      <div class="hero__content">
+          <!-- Kiri: Content -->
+          <div class="hero__content">
 
-        <!-- Badge -->
-        <div class="hero__badge">
-          <span>☕</span>
-          <span>Cafe & Eatery</span>
-        </div>
+            <!-- Badge -->
+            <div class="hero__badge">
+              <span>☕</span>
+              <span data-i18n="hero.badge">Cafe & Eatery</span>
+            </div>
 
-        <!-- Headline -->
-        <h1 class="hero__title">
-          Setiap Tegukan
-          <span class="hero__title-highlight">Membawa</span>
-          Kehangatan
-        </h1>
+            <!-- Headline -->
+            <h1 class="hero__title">
+              <span data-i18n="hero.title1">Setiap Tegukan</span>
+              <span class="hero__title-highlight" data-i18n="hero.title2">Membawa</span>
+              <span data-i18n="hero.title3">Kehangatan</span>
+            </h1>
 
-        <!-- Subheadline -->
-        <p class="hero__subtitle">
-          Nikmati kopi pilihan dan roti segar di tempat yang
-          nyaman. Cocok untuk kerja, belajar, atau sekadar
-          bersantai bersama orang tersayang.
-        </p>
-
-        <!-- CTA Buttons -->
-        <div class="hero__actions">
-          <a href="#menu" class="btn btn-primary">
-            Lihat Menu
-          </a>
-          <a href="#promo" class="btn btn-outline">
-            Daftar Promo
-          </a>
-        </div>
-
-        <!-- Stats -->
-        <div class="hero__stats">
-          <div class="hero__stat">
-            <span class="hero__stat-number">500+</span>
-            <span class="hero__stat-label">Pelanggan Setia</span>
-          </div>
-          <div class="hero__stat-divider"></div>
-          <div class="hero__stat">
-            <span class="hero__stat-number">20+</span>
-            <span class="hero__stat-label">Pilihan Menu</span>
-          </div>
-          <div class="hero__stat-divider"></div>
-          <div class="hero__stat">
-            <span class="hero__stat-number">4.9</span>
-            <span class="hero__stat-label">⭐ Rating</span>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Kanan: Image -->
-      <div class="hero__image-wrapper">
-        <div class="hero__image-container">
-
-          <!-- Ganti src dengan foto asli nanti -->
-          <img
-            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80"
-            alt="Secangkir kopi hangat di Nussa Cafe"
-            class="hero__image"
-            loading="eager"
-          />
-
-          <!-- Floating Card — Social Proof -->
-          <div class="hero__float-card">
-            <div class="hero__float-card-stars">⭐⭐⭐⭐⭐</div>
-            <p class="hero__float-card-text">
-              "Kopi terenak yang pernah aku coba!"
+            <!-- Subheadline -->
+            <p class="hero__subtitle" data-i18n="hero.subtitle">
+              Nikmati kopi pilihan dan roti segar di tempat yang
+              nyaman. Cocok untuk kerja, belajar, atau sekadar
+              bersantai bersama orang tersayang.
             </p>
-            <span class="hero__float-card-author">— Rina, Pelanggan Setia</span>
-          </div>
 
-          <!-- Floating Badge — Promo -->
-          <div class="hero__float-badge">
-            <span class="hero__float-badge-icon">🎉</span>
-            <span class="hero__float-badge-text">Promo Hari Ini!</span>
-          </div>
-
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ========================
-       ABOUT SECTION
-  ========================= -->
-  <section class="about section section-alt" id="about">
-    <div class="container about__container">
-
-      <!-- Kiri: Image Stack -->
-      <div class="about__images">
-
-        <!-- Foto Utama -->
-        <div class="about__image-main">
-          <img
-            src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&q=80"
-            alt="Suasana nyaman di dalam Nussa Cafe"
-            class="about__img"
-            loading="lazy"
-          />
-        </div>
-
-        <!-- Foto Kedua — Overlapping -->
-        <div class="about__image-secondary">
-          <img
-            src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=400&q=80"
-            alt="Barista meracik kopi di Nussa Cafe"
-            class="about__img"
-            loading="lazy"
-          />
-        </div>
-
-        <!-- Badge Since -->
-        <div class="about__badge">
-          <span class="about__badge-year">2024</span>
-          <span class="about__badge-text">Since</span>
-        </div>
-
-      </div>
-
-      <!-- Kanan: Content -->
-      <div class="about__content">
-
-        <!-- Label -->
-        <span class="section-label">Tentang Kami</span>
-
-        <!-- Headline -->
-        <h2 class="about__title">
-          Lebih dari Sekadar
-          <br />
-          Secangkir Kopi
-        </h2>
-
-        <!-- Story -->
-        <p class="about__text">
-          Nussa lahir dari kecintaan kami terhadap kopi dan
-          keinginan untuk menciptakan ruang yang terasa seperti
-          rumah kedua. Tempat di mana kamu bisa bekerja,
-          belajar, atau sekadar menikmati waktu.
-        </p>
-
-        <p class="about__text">
-          Setiap menu kami dibuat dengan bahan pilihan,
-          diracik dengan penuh perhatian — karena kami percaya
-          bahwa kopi yang baik dimulai dari proses yang baik.
-        </p>
-
-        <!-- Brand Values -->
-        <div class="about__values">
-
-          <div class="about__value">
-            <div class="about__value-icon">🌿</div>
-            <div class="about__value-content">
-              <h4 class="about__value-title">Bahan Segar Pilihan</h4>
-              <p class="about__value-desc">
-                Biji kopi dan bahan makanan dipilih langsung
-                dari sumber terpercaya.
-              </p>
+            <!-- CTA Buttons -->
+            <div class="hero__actions">
+              <a href="#menu" class="btn btn-primary" data-i18n="hero.cta1">
+                Lihat Menu
+              </a>
+              <a href="#promo" class="btn btn-outline" data-i18n="hero.cta2">
+                Daftar Promo
+              </a>
             </div>
-          </div>
 
-          <div class="about__value">
-            <div class="about__value-icon">☕</div>
-            <div class="about__value-content">
-              <h4 class="about__value-title">Racikan Penuh Cinta</h4>
-              <p class="about__value-desc">
-                Setiap minuman dibuat fresh to order oleh
-                barista berpengalaman kami.
-              </p>
+            <!-- Stats -->
+            <div class="hero__stats">
+              <div class="hero__stat">
+                <span class="hero__stat-number">500+</span>
+                <span class="hero__stat-label" data-i18n="hero.stat1">Pelanggan Setia</span>
+              </div>
+              <div class="hero__stat-divider"></div>
+              <div class="hero__stat">
+                <span class="hero__stat-number">20+</span>
+                <span class="hero__stat-label" data-i18n="hero.stat2">Pilihan Menu</span>
+              </div>
+              <div class="hero__stat-divider"></div>
+              <div class="hero__stat">
+                <span class="hero__stat-number">4.9</span>
+                <span class="hero__stat-label" data-i18n="hero.stat3">⭐ Rating</span>
+              </div>
             </div>
+
           </div>
 
-          <div class="about__value">
-            <div class="about__value-icon">🏡</div>
-            <div class="about__value-content">
-              <h4 class="about__value-title">Tempat yang Nyaman</h4>
-              <p class="about__value-desc">
-                Desain interior hangat dengan WiFi kencang,
-                cocok untuk kerja dan belajar.
-              </p>
-            </div>
-          </div>
+          <!-- Kanan: Image -->
+          <div class="hero__image-wrapper">
+            <div class="hero__image-container">
 
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ========================
-       MENU HIGHLIGHT SECTION
-  ========================= -->
-  <section class="menu section" id="menu">
-    <div class="container">
-
-      <!-- Section Header -->
-      <div class="section-header">
-        <span class="section-label">Menu Kami</span>
-        <h2 class="section-title">Pilihan Terbaik untuk Harimu</h2>
-        <p class="section-subtitle">
-          Dibuat fresh setiap hari dengan bahan pilihan.
-          Ada yang baru setiap minggunya!
-        </p>
-      </div>
-
-      <!-- Filter Tabs -->
-      <div class="menu__filters">
-        <button
-          class="menu__filter-btn active"
-          data-filter="all"
-        >
-          Semua
-        </button>
-        <button
-          class="menu__filter-btn"
-          data-filter="kopi"
-        >
-          ☕ Kopi
-        </button>
-        <button
-          class="menu__filter-btn"
-          data-filter="non-kopi"
-        >
-          🧋 Non-Kopi
-        </button>
-        <button
-          class="menu__filter-btn"
-          data-filter="roti"
-        >
-          🍞 Roti & Pastry
-        </button>
-      </div>
-
-      <!-- Menu Grid -->
-      <div class="menu__grid" id="menuGrid">
-
-        <!-- Card 1 -->
-        <div class="menu__card" data-category="kopi">
-          <div class="menu__card-image-wrapper">
-            <img
-              src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=80"
-              alt="Signature Latte Nussa"
-              class="menu__card-image"
-              loading="lazy"
-            />
-            <span class="menu__badge menu__badge--best">Best Seller</span>
-          </div>
-          <div class="menu__card-body">
-            <div class="menu__card-header">
-              <h3 class="menu__card-name">Nussa Signature Latte</h3>
-              <span class="menu__card-price">Rp 32.000</span>
-            </div>
-            <p class="menu__card-desc">
-              Espresso double shot dengan susu segar,
-              caramel drizzle & taburan sea salt.
-            </p>
-            <button class="menu__card-btn">
-              + Pesan
-            </button>
-          </div>
-        </div>
-
-        <!-- Card 2 -->
-        <div class="menu__card" data-category="kopi">
-          <div class="menu__card-image-wrapper">
-            <img
-              src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80"
-              alt="Iced Americano"
-              class="menu__card-image"
-              loading="lazy"
-            />
-          </div>
-          <div class="menu__card-body">
-            <div class="menu__card-header">
-              <h3 class="menu__card-name">Iced Americano</h3>
-              <span class="menu__card-price">Rp 25.000</span>
-            </div>
-            <p class="menu__card-desc">
-              Espresso segar dengan air dingin &
-              es batu. Simpel tapi selalu memuaskan.
-            </p>
-            <button class="menu__card-btn">
-              + Pesan
-            </button>
-          </div>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="menu__card" data-category="kopi">
-          <div class="menu__card-image-wrapper">
-            <img
-              src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&q=80"
-              alt="Brown Sugar Oat Latte"
-              class="menu__card-image"
-              loading="lazy"
-            />
-            <span class="menu__badge menu__badge--new">New</span>
-          </div>
-          <div class="menu__card-body">
-            <div class="menu__card-header">
-              <h3 class="menu__card-name">Brown Sugar Oat Latte</h3>
-              <span class="menu__card-price">Rp 35.000</span>
-            </div>
-            <p class="menu__card-desc">
-              Oat milk creamy dengan brown sugar syrup
-              & espresso yang bold.
-            </p>
-            <button class="menu__card-btn">
-              + Pesan
-            </button>
-          </div>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="menu__card" data-category="non-kopi">
-          <div class="menu__card-image-wrapper">
-            <img
-              src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&q=80"
-              alt="Matcha Latte"
-              class="menu__card-image"
-              loading="lazy"
-            />
-            <span class="menu__badge menu__badge--best">Best Seller</span>
-          </div>
-          <div class="menu__card-body">
-            <div class="menu__card-header">
-              <h3 class="menu__card-name">Matcha Latte</h3>
-              <span class="menu__card-price">Rp 30.000</span>
-            </div>
-            <p class="menu__card-desc">
-              Matcha premium Jepang dengan susu segar.
-              Creamy, earthy & menyegarkan.
-            </p>
-            <button class="menu__card-btn">
-              + Pesan
-            </button>
-          </div>
-        </div>
-
-        <!-- Card 5 -->
-        <div class="menu__card" data-category="non-kopi">
-          <div class="menu__card-image-wrapper">
-            <img
-              src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=400&q=80"
-              alt="Strawberry Smoothie"
-              class="menu__card-image"
-              loading="lazy"
-            />
-          </div>
-          <div class="menu__card-body">
-            <div class="menu__card-header">
-              <h3 class="menu__card-name">Strawberry Smoothie</h3>
-              <span class="menu__card-price">Rp 28.000</span>
-            </div>
-            <p class="menu__card-desc">
-              Blend stroberi segar dengan yogurt &
-              madu. Segar & menyehatkan.
-            </p>
-            <button class="menu__card-btn">
-              + Pesan
-            </button>
-          </div>
-        </div>
-
-        <!-- Card 6 -->
-        <div class="menu__card" data-category="roti">
-          <div class="menu__card-image-wrapper">
-            <img
-              src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400&q=80"
-              alt="Croissant Mentega"
-              class="menu__card-image"
-              loading="lazy"
-            />
-            <span class="menu__badge menu__badge--new">New</span>
-          </div>
-          <div class="menu__card-body">
-            <div class="menu__card-header">
-              <h3 class="menu__card-name">Butter Croissant</h3>
-              <span class="menu__card-price">Rp 22.000</span>
-            </div>
-            <p class="menu__card-desc">
-              Croissant renyah berlapis mentega premium.
-              Dipanggang fresh setiap pagi.
-            </p>
-            <button class="menu__card-btn">
-              + Pesan
-            </button>
-          </div>
-        </div>
-
-      </div>
-      <!-- End Menu Grid -->
-
-      <!-- CTA Bottom -->
-      <div class="menu__cta">
-        <p class="menu__cta-text">
-          Masih banyak menu lezat lainnya yang menunggumu!
-        </p>
-        <a href="#" class="btn btn-outline">
-          Lihat Menu Lengkap
-        </a>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ========================
-       WHY CHOOSE US SECTION
-  ========================= -->
-  <section class="why section section-alt" id="why">
-    <div class="container">
-
-      <!-- Section Header -->
-      <div class="section-header">
-        <span class="section-label">Kenapa Nussa?</span>
-        <h2 class="section-title">Bukan Sekadar Tempat Ngopi</h2>
-        <p class="section-subtitle">
-          Kami hadir untuk memberikan pengalaman terbaik —
-          dari kualitas minuman hingga kenyamanan tempat.
-        </p>
-      </div>
-
-      <!-- Stats Row -->
-      <div class="why__stats">
-
-        <div class="why__stat">
-          <span class="why__stat-number">500+</span>
-          <span class="why__stat-label">Pelanggan Setia</span>
-        </div>
-
-        <div class="why__stat">
-          <span class="why__stat-number">20+</span>
-          <span class="why__stat-label">Pilihan Menu</span>
-        </div>
-
-        <div class="why__stat">
-          <span class="why__stat-number">2</span>
-          <span class="why__stat-label">Tahun Berdiri</span>
-        </div>
-
-        <div class="why__stat">
-          <span class="why__stat-number">4.9 ⭐</span>
-          <span class="why__stat-label">Rating Google</span>
-        </div>
-
-      </div>
-
-      <!-- Features Grid -->
-      <div class="why__grid">
-
-        <!-- Feature 1 -->
-        <div class="why__card">
-          <div class="why__card-icon">🚀</div>
-          <h3 class="why__card-title">Order Cepat & Mudah</h3>
-          <p class="why__card-desc">
-            Pesan langsung di tempat atau via WhatsApp.
-            Minumanmu siap dalam hitungan menit tanpa
-            perlu antri lama.
-          </p>
-        </div>
-
-        <!-- Feature 2 -->
-        <div class="why__card">
-          <div class="why__card-icon">🌿</div>
-          <h3 class="why__card-title">Bahan Premium Pilihan</h3>
-          <p class="why__card-desc">
-            Biji kopi single origin, susu segar lokal,
-            dan bahan makanan berkualitas tinggi.
-            Rasa tidak pernah kami kompromikan.
-          </p>
-        </div>
-
-        <!-- Feature 3 -->
-        <div class="why__card">
-          <div class="why__card-icon">📶</div>
-          <h3 class="why__card-title">Free WiFi Super Kencang</h3>
-          <p class="why__card-desc">
-            Koneksi 100 Mbps dedicated khusus pelanggan.
-            Cocok untuk kerja remote, meeting online,
-            atau sekadar streaming.
-          </p>
-        </div>
-
-        <!-- Feature 4 -->
-        <div class="why__card">
-          <div class="why__card-icon">🎁</div>
-          <h3 class="why__card-title">Program Loyalty Nussa</h3>
-          <p class="why__card-desc">
-            Setiap pembelian kamu mendapat poin.
-            Kumpulkan poin untuk dapat minuman gratis
-            dan diskon eksklusif member.
-          </p>
-        </div>
-
-        <!-- Feature 5 -->
-        <div class="why__card">
-          <div class="why__card-icon">🕐</div>
-          <h3 class="why__card-title">Buka Setiap Hari</h3>
-          <p class="why__card-desc">
-            Kami buka dari pagi hingga malam, 7 hari
-            seminggu. Karena kamu butuh kopi kapanpun,
-            kami selalu ada.
-          </p>
-        </div>
-
-        <!-- Feature 6 -->
-        <div class="why__card">
-          <div class="why__card-icon">🛋️</div>
-          <h3 class="why__card-title">Ruang Nyaman & Estetik</h3>
-          <p class="why__card-desc">
-            Interior hangat dengan pencahayaan yang pas.
-            Tersedia area cozy untuk sendiri maupun
-            meja besar untuk grup.
-          </p>
-        </div>
-
-      </div>
-      <!-- End Features Grid -->
-
-    </div>
-  </section>
-
-  <!-- ========================
-       PROMO & LEAD CAPTURE
-  ========================= -->
-  <section class="promo section" id="promo">
-    <div class="container promo__container">
-
-      <!-- Kiri: Promo Info -->
-      <div class="promo__info">
-
-        <!-- Label -->
-        <span class="section-label">Promo Eksklusif</span>
-
-        <!-- Headline -->
-        <h2 class="promo__title">
-          Jadi Member Nussa,
-          <br/>
-          Dapat Banyak Keuntungan!
-        </h2>
-
-        <!-- Deskripsi -->
-        <p class="promo__desc">
-          Daftarkan emailmu sekarang dan jadilah
-          yang pertama tahu promo terbaru Nussa Cafe.
-          Gratis, tanpa syarat tersembunyi.
-        </p>
-
-        <!-- Benefit List -->
-        <ul class="promo__benefits">
-
-          <li class="promo__benefit">
-            <span class="promo__benefit-icon">🎉</span>
-            <div class="promo__benefit-text">
-              <strong>Diskon 20% untuk Member Baru</strong>
-              <span>Langsung bisa dipakai di kunjungan pertama</span>
-            </div>
-          </li>
-
-          <li class="promo__benefit">
-            <span class="promo__benefit-icon">📢</span>
-            <div class="promo__benefit-text">
-              <strong>Info Promo Lebih Awal</strong>
-              <span>Dapat notifikasi sebelum diumumkan ke publik</span>
-            </div>
-          </li>
-
-          <li class="promo__benefit">
-            <span class="promo__benefit-icon">🎂</span>
-            <div class="promo__benefit-text">
-              <strong>Surprise di Hari Ulang Tahun</strong>
-              <span>Hadiah spesial dari kami khusus di hari istimewamu</span>
-            </div>
-          </li>
-
-          <li class="promo__benefit">
-            <span class="promo__benefit-icon">🎁</span>
-            <div class="promo__benefit-text">
-              <strong>Poin Double Setiap Weekend</strong>
-              <span>Kumpulkan poin 2x lebih cepat setiap Sabtu & Minggu</span>
-            </div>
-          </li>
-
-        </ul>
-
-      </div>
-
-      <!-- Kanan: Form -->
-      <div class="promo__form-wrapper">
-
-        <!-- Form Card -->
-        <div class="promo__form-card" id="formCard">
-
-          <div class="promo__form-header">
-            <h3 class="promo__form-title">Daftar Sekarang</h3>
-            <p class="promo__form-subtitle">
-              Sudah <strong>500+ member</strong> bergabung.
-              Giliran kamu! 🚀
-            </p>
-          </div>
-
-          <!-- Form -->
-          <div class="promo__form" id="promoForm">
-
-            <!-- Input Nama -->
-            <div class="form__group">
-              <label class="form__label" for="inputName">
-                Nama Lengkap
-              </label>
-              <input
-                type="text"
-                id="inputName"
-                class="form__input"
-                placeholder="Contoh: Budi Santoso"
-                autocomplete="name"
+              <img
+                src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80"
+                alt="Secangkir kopi hangat di Nussa Cafe"
+                class="hero__image"
+                loading="eager"
               />
-              <span class="form__error" id="errorName"></span>
-            </div>
 
-            <!-- Input Email -->
-            <div class="form__group">
-              <label class="form__label" for="inputEmail">
-                Alamat Email
-              </label>
-              <input
-                type="email"
-                id="inputEmail"
-                class="form__input"
-                placeholder="contoh@email.com"
-                autocomplete="email"
-              />
-              <span class="form__error" id="errorEmail"></span>
-            </div>
-
-            <!-- Checkbox -->
-            <div class="form__group form__group--checkbox">
-              <label class="form__checkbox-label" for="inputAgree">
-                <input
-                  type="checkbox"
-                  id="inputAgree"
-                  class="form__checkbox"
-                />
-                <span class="form__checkbox-custom"></span>
-                <span class="form__checkbox-text">
-                  Saya setuju menerima info promo &
-                  penawaran dari Nussa Cafe
+              <!-- Floating Card — Social Proof -->
+              <div class="hero__float-card">
+                <div class="hero__float-card-stars">⭐⭐⭐⭐⭐</div>
+                <p class="hero__float-card-text" data-i18n="hero.floatReview">
+                  "Kopi terenak yang pernah aku coba!"
+                </p>
+                <span class="hero__float-card-author" data-i18n="hero.floatAuthor">
+                  — Rina, Pelanggan Setia
                 </span>
-              </label>
-              <span class="form__error" id="errorAgree"></span>
+              </div>
+
+              <!-- Floating Badge — Promo -->
+              <div class="hero__float-badge">
+                <span class="hero__float-badge-icon">🎉</span>
+                <span class="hero__float-badge-text" data-i18n="hero.floatBadge">
+                  Promo Hari Ini!
+                </span>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+
+      <!-- ========================
+           ABOUT SECTION
+      ========================= -->
+      <section class="about section section-alt" id="about">
+        <div class="container about__container">
+
+          <!-- Kiri: Image Stack -->
+          <div class="about__images">
+
+            <div class="about__image-main">
+              <img
+                src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&q=80"
+                alt="Suasana nyaman di dalam Nussa Cafe"
+                class="about__img"
+                loading="lazy"
+              />
             </div>
 
-            <!-- Submit Button -->
-            <button
-              class="btn btn-primary promo__submit-btn"
-              id="submitBtn"
-              type="button"
-            >
-              Daftar Gratis Sekarang 🎉
+            <div class="about__image-secondary">
+              <img
+                src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=400&q=80"
+                alt="Barista meracik kopi di Nussa Cafe"
+                class="about__img"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="about__badge">
+              <span class="about__badge-year">2024</span>
+              <span class="about__badge-text">Since</span>
+            </div>
+
+          </div>
+
+          <!-- Kanan: Content -->
+          <div class="about__content">
+
+            <span class="section-label" data-i18n="about.label">Tentang Kami</span>
+
+            <h2 class="about__title" data-i18n="about.title">
+              Lebih dari Sekadar Secangkir Kopi
+            </h2>
+
+            <p class="about__text" data-i18n="about.text1">
+              Nussa lahir dari kecintaan kami terhadap kopi dan
+              keinginan untuk menciptakan ruang yang terasa seperti
+              rumah kedua. Tempat di mana kamu bisa bekerja,
+              belajar, atau sekadar menikmati waktu.
+            </p>
+
+            <p class="about__text" data-i18n="about.text2">
+              Setiap menu kami dibuat dengan bahan pilihan,
+              diracik dengan penuh perhatian — karena kami percaya
+              bahwa kopi yang baik dimulai dari proses yang baik.
+            </p>
+
+            <!-- Brand Values -->
+            <div class="about__values">
+
+              <div class="about__value">
+                <div class="about__value-icon">🌿</div>
+                <div class="about__value-content">
+                  <h4 class="about__value-title" data-i18n="about.value1Title">Bahan Segar Pilihan</h4>
+                  <p class="about__value-desc" data-i18n="about.value1Desc">
+                    Biji kopi dan bahan makanan dipilih langsung
+                    dari sumber terpercaya.
+                  </p>
+                </div>
+              </div>
+
+              <div class="about__value">
+                <div class="about__value-icon">☕</div>
+                <div class="about__value-content">
+                  <h4 class="about__value-title" data-i18n="about.value2Title">Racikan Penuh Cinta</h4>
+                  <p class="about__value-desc" data-i18n="about.value2Desc">
+                    Setiap minuman dibuat fresh to order oleh
+                    barista berpengalaman kami.
+                  </p>
+                </div>
+              </div>
+
+              <div class="about__value">
+                <div class="about__value-icon">🏡</div>
+                <div class="about__value-content">
+                  <h4 class="about__value-title" data-i18n="about.value3Title">Tempat yang Nyaman</h4>
+                  <p class="about__value-desc" data-i18n="about.value3Desc">
+                    Desain interior hangat dengan WiFi kencang,
+                    cocok untuk kerja dan belajar.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+
+      <!-- ========================
+           MENU HIGHLIGHT SECTION
+      ========================= -->
+      <section class="menu section" id="menu">
+        <div class="container">
+
+          <div class="section-header">
+            <span class="section-label" data-i18n="menu.label">Menu Kami</span>
+            <h2 class="section-title" data-i18n="menu.title">Pilihan Terbaik untuk Harimu</h2>
+            <p class="section-subtitle" data-i18n="menu.subtitle">
+              Dibuat fresh setiap hari dengan bahan pilihan.
+              Ada yang baru setiap minggunya!
+            </p>
+          </div>
+
+          <!-- Filter Tabs -->
+          <div class="menu__filters">
+            <button class="menu__filter-btn active" data-filter="all" data-i18n="menu.filterAll">
+              Semua
             </button>
+            <button class="menu__filter-btn" data-filter="kopi" data-i18n="menu.filterKopi">
+              ☕ Kopi
+            </button>
+            <button class="menu__filter-btn" data-filter="non-kopi" data-i18n="menu.filterNonKopi">
+              🧋 Non-Kopi
+            </button>
+            <button class="menu__filter-btn" data-filter="roti" data-i18n="menu.filterRoti">
+              🍞 Roti & Pastry
+            </button>
+          </div>
 
-            <!-- Privacy Note -->
-            <p class="promo__privacy">
-              🔒 Data kamu aman. Tidak akan kami bagikan
-              ke pihak manapun.
+          <!-- Menu Grid -->
+          <div class="menu__grid" id="menuGrid">
+
+            <!-- Card 1 -->
+            <div class="menu__card" data-category="kopi">
+              <div class="menu__card-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=80"
+                  alt="Signature Latte Nussa"
+                  class="menu__card-image"
+                  loading="lazy"
+                />
+                <span class="menu__badge menu__badge--best" data-i18n="menu.badgeBest">Best Seller</span>
+              </div>
+              <div class="menu__card-body">
+                <div class="menu__card-header">
+                  <h3 class="menu__card-name">Nussa Signature Latte</h3>
+                  <span class="menu__card-price">Rp 32.000</span>
+                </div>
+                <p class="menu__card-desc" data-i18n="menu.card1Desc">
+                  Espresso double shot dengan susu segar,
+                  caramel drizzle & taburan sea salt.
+                </p>
+                <button class="menu__card-btn" data-i18n="menu.orderBtn">+ Pesan</button>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="menu__card" data-category="kopi">
+              <div class="menu__card-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80"
+                  alt="Iced Americano"
+                  class="menu__card-image"
+                  loading="lazy"
+                />
+              </div>
+              <div class="menu__card-body">
+                <div class="menu__card-header">
+                  <h3 class="menu__card-name">Iced Americano</h3>
+                  <span class="menu__card-price">Rp 25.000</span>
+                </div>
+                <p class="menu__card-desc" data-i18n="menu.card2Desc">
+                  Espresso segar dengan air dingin &
+                  es batu. Simpel tapi selalu memuaskan.
+                </p>
+                <button class="menu__card-btn" data-i18n="menu.orderBtn">+ Pesan</button>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="menu__card" data-category="kopi">
+              <div class="menu__card-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&q=80"
+                  alt="Brown Sugar Oat Latte"
+                  class="menu__card-image"
+                  loading="lazy"
+                />
+                <span class="menu__badge menu__badge--new" data-i18n="menu.badgeNew">New</span>
+              </div>
+              <div class="menu__card-body">
+                <div class="menu__card-header">
+                  <h3 class="menu__card-name">Brown Sugar Oat Latte</h3>
+                  <span class="menu__card-price">Rp 35.000</span>
+                </div>
+                <p class="menu__card-desc" data-i18n="menu.card3Desc">
+                  Oat milk creamy dengan brown sugar syrup
+                  & espresso yang bold.
+                </p>
+                <button class="menu__card-btn" data-i18n="menu.orderBtn">+ Pesan</button>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="menu__card" data-category="non-kopi">
+              <div class="menu__card-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&q=80"
+                  alt="Matcha Latte"
+                  class="menu__card-image"
+                  loading="lazy"
+                />
+                <span class="menu__badge menu__badge--best" data-i18n="menu.badgeBest">Best Seller</span>
+              </div>
+              <div class="menu__card-body">
+                <div class="menu__card-header">
+                  <h3 class="menu__card-name">Matcha Latte</h3>
+                  <span class="menu__card-price">Rp 30.000</span>
+                </div>
+                <p class="menu__card-desc" data-i18n="menu.card4Desc">
+                  Matcha premium Jepang dengan susu segar.
+                  Creamy, earthy & menyegarkan.
+                </p>
+                <button class="menu__card-btn" data-i18n="menu.orderBtn">+ Pesan</button>
+              </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="menu__card" data-category="non-kopi">
+              <div class="menu__card-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=400&q=80"
+                  alt="Strawberry Smoothie"
+                  class="menu__card-image"
+                  loading="lazy"
+                />
+              </div>
+              <div class="menu__card-body">
+                <div class="menu__card-header">
+                  <h3 class="menu__card-name">Strawberry Smoothie</h3>
+                  <span class="menu__card-price">Rp 28.000</span>
+                </div>
+                <p class="menu__card-desc" data-i18n="menu.card5Desc">
+                  Blend stroberi segar dengan yogurt &
+                  madu. Segar & menyehatkan.
+                </p>
+                <button class="menu__card-btn" data-i18n="menu.orderBtn">+ Pesan</button>
+              </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="menu__card" data-category="roti">
+              <div class="menu__card-image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400&q=80"
+                  alt="Croissant Mentega"
+                  class="menu__card-image"
+                  loading="lazy"
+                />
+                <span class="menu__badge menu__badge--new" data-i18n="menu.badgeNew">New</span>
+              </div>
+              <div class="menu__card-body">
+                <div class="menu__card-header">
+                  <h3 class="menu__card-name">Butter Croissant</h3>
+                  <span class="menu__card-price">Rp 22.000</span>
+                </div>
+                <p class="menu__card-desc" data-i18n="menu.card6Desc">
+                  Croissant renyah berlapis mentega premium.
+                  Dipanggang fresh setiap pagi.
+                </p>
+                <button class="menu__card-btn" data-i18n="menu.orderBtn">+ Pesan</button>
+              </div>
+            </div>
+
+          </div>
+          <!-- End Menu Grid -->
+
+          <!-- CTA Bottom -->
+          <div class="menu__cta">
+            <p class="menu__cta-text" data-i18n="menu.ctaText">
+              Masih banyak menu lezat lainnya yang menunggumu!
             </p>
-
-          </div>
-          <!-- End Form -->
-
-        </div>
-        <!-- End Form Card -->
-
-        <!-- Success State — hidden by default -->
-        <div class="promo__success" id="promoSuccess">
-          <div class="promo__success-icon">🎉</div>
-          <h3 class="promo__success-title">
-            Yeay! Kamu Resmi Jadi Member Nussa!
-          </h3>
-          <p class="promo__success-desc">
-            Cek emailmu untuk mendapatkan
-            <strong>voucher diskon 20%</strong> pertamamu.
-          </p>
-          <div class="promo__success-badge">
-            Selamat Datang di Keluarga Nussa ☕
-          </div>
-        </div>
-
-      </div>
-      <!-- End Form Wrapper -->
-
-    </div>
-  </section>
-
-  <!-- ========================
-       TESTIMONIALS SECTION
-  ========================= -->
-  <section class="testimonials section section-alt" id="testimonials">
-    <div class="container">
-
-      <!-- Section Header -->
-      <div class="section-header">
-        <span class="section-label">Testimoni</span>
-        <h2 class="section-title">Kata Mereka tentang Nussa</h2>
-        <p class="section-subtitle">
-          Lebih dari 500 pelanggan sudah merasakan
-          pengalaman terbaik di Nussa Cafe.
-        </p>
-
-        <!-- Overall Rating -->
-        <div class="testimonials__overall">
-          <div class="testimonials__overall-score">4.9</div>
-          <div class="testimonials__overall-info">
-            <div class="testimonials__stars">
-              ⭐⭐⭐⭐⭐
-            </div>
-            <p class="testimonials__overall-text">
-              Berdasarkan 200+ ulasan di Google
-            </p>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Testimonial Grid -->
-      <div class="testimonials__grid">
-
-        <!-- Card 1 -->
-        <div class="testimonials__card">
-          <div class="testimonials__card-stars">⭐⭐⭐⭐⭐</div>
-          <p class="testimonials__card-text">
-            "Nussa jadi tempat favorit buat ngerjain tugas.
-            WiFi-nya kencang banget, kopinya enak, dan
-            tempatnya nyaman. Bisa betah berjam-jam di sini
-            tanpa merasa diusir!"
-          </p>
-          <div class="testimonials__card-author">
-            <div class="testimonials__avatar">R</div>
-            <div class="testimonials__author-info">
-              <strong class="testimonials__author-name">Rina Marlina</strong>
-              <span class="testimonials__author-role">Mahasiswa UI</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 2 -->
-        <div class="testimonials__card">
-          <div class="testimonials__card-stars">⭐⭐⭐⭐⭐</div>
-          <p class="testimonials__card-text">
-            "Nussa Signature Latte-nya beda dari kafe lain.
-            Ada rasa caramel dan sea salt yang bikin nagih.
-            Udah langganan tiap pagi sebelum kerja!"
-          </p>
-          <div class="testimonials__card-author">
-            <div class="testimonials__avatar">B</div>
-            <div class="testimonials__author-info">
-              <strong class="testimonials__author-name">Budi Prasetyo</strong>
-              <span class="testimonials__author-role">Software Engineer</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="testimonials__card">
-          <div class="testimonials__card-stars">⭐⭐⭐⭐⭐</div>
-          <p class="testimonials__card-text">
-            "Croissant-nya fresh banget, dipanggang tiap pagi.
-            Dipaduin sama matcha latte = kombinasi sempurna
-            buat sarapan. Harganya juga ramah di kantong!"
-          </p>
-          <div class="testimonials__card-author">
-            <div class="testimonials__avatar">S</div>
-            <div class="testimonials__author-info">
-              <strong class="testimonials__author-name">Sari Dewi</strong>
-              <span class="testimonials__author-role">Graphic Designer</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="testimonials__card">
-          <div class="testimonials__card-stars">⭐⭐⭐⭐⭐</div>
-          <p class="testimonials__card-text">
-            "Sering banget meeting online di sini.
-            Suasananya kondusif, tidak terlalu berisik,
-            dan stafnya ramah. Highly recommended buat
-            para remote worker!"
-          </p>
-          <div class="testimonials__card-author">
-            <div class="testimonials__avatar">A</div>
-            <div class="testimonials__author-info">
-              <strong class="testimonials__author-name">Andi Firmansyah</strong>
-              <span class="testimonials__author-role">Digital Marketer</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 5 -->
-        <div class="testimonials__card">
-          <div class="testimonials__card-stars">⭐⭐⭐⭐⭐</div>
-          <p class="testimonials__card-text">
-            "Dapet voucher ulang tahun dari Nussa,
-            langsung dicoba dan pelayanannya super ramah!
-            Program loyalty-nya juga worth it banget,
-            poin cepat terkumpul."
-          </p>
-          <div class="testimonials__card-author">
-            <div class="testimonials__avatar">D</div>
-            <div class="testimonials__author-info">
-              <strong class="testimonials__author-name">Dina Kusuma</strong>
-              <span class="testimonials__author-role">Pelajar SMA</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 6 -->
-        <div class="testimonials__card">
-          <div class="testimonials__card-stars">⭐⭐⭐⭐⭐</div>
-          <p class="testimonials__card-text">
-            "Buka dari pagi sampai malam, jadi bisa
-            mampir kapanpun. Brown Sugar Oat Latte-nya
-            jadi menu favorit saya. Konsisten enak
-            dari pertama kali coba sampai sekarang!"
-          </p>
-          <div class="testimonials__card-author">
-            <div class="testimonials__avatar">F</div>
-            <div class="testimonials__author-info">
-              <strong class="testimonials__author-name">Fajar Nugroho</strong>
-              <span class="testimonials__author-role">Freelance Writer</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-      <!-- End Testimonial Grid -->
-
-    </div>
-  </section>
-
-  <!-- ========================
-       CTA FINAL SECTION
-  ========================= -->
-  <section class="cta-final section" id="cta">
-    <div class="container">
-
-      <div class="cta-final__card">
-
-        <!-- Dekoratif background -->
-        <div class="cta-final__decoration cta-final__decoration--left">☕</div>
-        <div class="cta-final__decoration cta-final__decoration--right">🍞</div>
-
-        <!-- Content -->
-        <div class="cta-final__content">
-
-          <span class="cta-final__label">Tunggu Apa Lagi?</span>
-
-          <h2 class="cta-final__title">
-            Kopi Terbaikmu
-            Sudah Menunggu
-          </h2>
-
-          <p class="cta-final__subtitle">
-            Kunjungi Nussa Cafe hari ini dan rasakan
-            sendiri pengalaman ngopi yang berbeda.
-            Tunjukkan halaman ini untuk dapat
-            <strong>diskon 10% di kunjungan pertama!</strong>
-          </p>
-
-          <div class="cta-final__actions">
-            <a href="#location" class="btn btn-primary cta-final__btn">
-              📍 Kunjungi Kami Sekarang
-            </a>
-            
-              href="https://wa.me/6281234567890"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn cta-final__btn-wa"
-            >
-              💬 Chat via WhatsApp
+            <a href="#" class="btn btn-outline" data-i18n="menu.ctaBtn">
+              Lihat Menu Lengkap
             </a>
           </div>
 
         </div>
-
-      </div>
-
-    </div>
-  </section>
+      </section>
 
 
-  <!-- ========================
-       LOCATION SECTION
-  ========================= -->
-  <section class="location section section-alt" id="location">
-    <div class="container location__container">
+      <!-- ========================
+           WHY CHOOSE US SECTION
+      ========================= -->
+      <section class="why section section-alt" id="why">
+        <div class="container">
 
-      <!-- Kiri: Info -->
-      <div class="location__info">
-
-        <span class="section-label">Lokasi Kami</span>
-        <h2 class="location__title">Temukan Nussa Cafe</h2>
-
-        <!-- Alamat -->
-        <div class="location__detail">
-          <div class="location__detail-icon">📍</div>
-          <div class="location__detail-content">
-            <strong class="location__detail-label">Alamat</strong>
-            <p class="location__detail-text">
-              Jl. Merdeka No. 88, Kelurahan Bahagia,
-              Kecamatan Sejahtera, Kota Nussa 12345
+          <div class="section-header">
+            <span class="section-label" data-i18n="why.label">Kenapa Nussa?</span>
+            <h2 class="section-title" data-i18n="why.title">Bukan Sekadar Tempat Ngopi</h2>
+            <p class="section-subtitle" data-i18n="why.subtitle">
+              Kami hadir untuk memberikan pengalaman terbaik —
+              dari kualitas minuman hingga kenyamanan tempat.
             </p>
           </div>
-        </div>
 
-        <!-- Jam Buka -->
-        <div class="location__detail">
-          <div class="location__detail-icon">🕐</div>
-          <div class="location__detail-content">
-            <strong class="location__detail-label">Jam Operasional</strong>
-            <div class="location__hours">
-              <div class="location__hours-row">
-                <span>Senin – Jumat</span>
-                <span>07.00 – 22.00</span>
+          <!-- Stats Row -->
+          <div class="why__stats">
+            <div class="why__stat">
+              <span class="why__stat-number">500+</span>
+              <span class="why__stat-label" data-i18n="why.stat1">Pelanggan Setia</span>
+            </div>
+            <div class="why__stat">
+              <span class="why__stat-number">20+</span>
+              <span class="why__stat-label" data-i18n="why.stat2">Pilihan Menu</span>
+            </div>
+            <div class="why__stat">
+              <span class="why__stat-number">2</span>
+              <span class="why__stat-label" data-i18n="why.stat3">Tahun Berdiri</span>
+            </div>
+            <div class="why__stat">
+              <span class="why__stat-number">4.9 ⭐</span>
+              <span class="why__stat-label" data-i18n="why.stat4">Rating Google</span>
+            </div>
+          </div>
+
+          <!-- Features Grid -->
+          <div class="why__grid">
+
+            <div class="why__card">
+              <div class="why__card-icon">🚀</div>
+              <h3 class="why__card-title" data-i18n="why.card1Title">Order Cepat & Mudah</h3>
+              <p class="why__card-desc" data-i18n="why.card1Desc">
+                Pesan langsung di tempat atau via WhatsApp.
+                Minumanmu siap dalam hitungan menit tanpa
+                perlu antri lama.
+              </p>
+            </div>
+
+            <div class="why__card">
+              <div class="why__card-icon">🌿</div>
+              <h3 class="why__card-title" data-i18n="why.card2Title">Bahan Premium Pilihan</h3>
+              <p class="why__card-desc" data-i18n="why.card2Desc">
+                Biji kopi single origin, susu segar lokal,
+                dan bahan makanan berkualitas tinggi.
+                Rasa tidak pernah kami kompromikan.
+              </p>
+            </div>
+
+            <div class="why__card">
+              <div class="why__card-icon">📶</div>
+              <h3 class="why__card-title" data-i18n="why.card3Title">Free WiFi Super Kencang</h3>
+              <p class="why__card-desc" data-i18n="why.card3Desc">
+                Koneksi 100 Mbps dedicated khusus pelanggan.
+                Cocok untuk kerja remote, meeting online,
+                atau sekadar streaming.
+              </p>
+            </div>
+
+            <div class="why__card">
+              <div class="why__card-icon">🎁</div>
+              <h3 class="why__card-title" data-i18n="why.card4Title">Program Loyalty Nussa</h3>
+              <p class="why__card-desc" data-i18n="why.card4Desc">
+                Setiap pembelian kamu mendapat poin.
+                Kumpulkan poin untuk dapat minuman gratis
+                dan diskon eksklusif member.
+              </p>
+            </div>
+
+            <div class="why__card">
+              <div class="why__card-icon">🕐</div>
+              <h3 class="why__card-title" data-i18n="why.card5Title">Buka Setiap Hari</h3>
+              <p class="why__card-desc" data-i18n="why.card5Desc">
+                Kami buka dari pagi hingga malam, 7 hari
+                seminggu. Karena kamu butuh kopi kapanpun,
+                kami selalu ada.
+              </p>
+            </div>
+
+            <div class="why__card">
+              <div class="why__card-icon">🛋️</div>
+              <h3 class="why__card-title" data-i18n="why.card6Title">Ruang Nyaman & Estetik</h3>
+              <p class="why__card-desc" data-i18n="why.card6Desc">
+                Interior hangat dengan pencahayaan yang pas.
+                Tersedia area cozy untuk sendiri maupun
+                meja besar untuk grup.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+
+      <!-- ========================
+           PROMO & LEAD CAPTURE
+      ========================= -->
+      <section class="promo section" id="promo">
+        <div class="container promo__container">
+
+          <!-- Kiri: Promo Info -->
+          <div class="promo__info">
+
+            <span class="section-label" data-i18n="promo.label">Promo Eksklusif</span>
+
+            <h2 class="promo__title" data-i18n="promo.title">
+              Jadi Member Nussa, Dapat Banyak Keuntungan!
+            </h2>
+
+            <p class="promo__desc" data-i18n="promo.desc">
+              Daftarkan emailmu sekarang dan jadilah
+              yang pertama tahu promo terbaru Nussa Cafe.
+              Gratis, tanpa syarat tersembunyi.
+            </p>
+
+            <ul class="promo__benefits">
+
+              <li class="promo__benefit">
+                <span class="promo__benefit-icon">🎉</span>
+                <div class="promo__benefit-text">
+                  <strong data-i18n="promo.benefit1Title">Diskon 20% untuk Member Baru</strong>
+                  <span data-i18n="promo.benefit1Desc">Langsung bisa dipakai di kunjungan pertama</span>
+                </div>
+              </li>
+
+              <li class="promo__benefit">
+                <span class="promo__benefit-icon">📢</span>
+                <div class="promo__benefit-text">
+                  <strong data-i18n="promo.benefit2Title">Info Promo Lebih Awal</strong>
+                  <span data-i18n="promo.benefit2Desc">Dapat notifikasi sebelum diumumkan ke publik</span>
+                </div>
+              </li>
+
+              <li class="promo__benefit">
+                <span class="promo__benefit-icon">🎂</span>
+                <div class="promo__benefit-text">
+                  <strong data-i18n="promo.benefit3Title">Surprise di Hari Ulang Tahun</strong>
+                  <span data-i18n="promo.benefit3Desc">Hadiah spesial dari kami khusus di hari istimewamu</span>
+                </div>
+              </li>
+
+              <li class="promo__benefit">
+                <span class="promo__benefit-icon">🎁</span>
+                <div class="promo__benefit-text">
+                  <strong data-i18n="promo.benefit4Title">Poin Double Setiap Weekend</strong>
+                  <span data-i18n="promo.benefit4Desc">Kumpulkan poin 2x lebih cepat setiap Sabtu & Minggu</span>
+                </div>
+              </li>
+
+            </ul>
+
+          </div>
+
+          <!-- Kanan: Form -->
+          <div class="promo__form-wrapper">
+
+            <div class="promo__form-card" id="formCard">
+
+              <div class="promo__form-header">
+                <h3 class="promo__form-title" data-i18n="promo.formTitle">Daftar Sekarang</h3>
+                <p class="promo__form-subtitle">
+                  Sudah <strong>500+ member</strong> bergabung.
+                  Giliran kamu! 🚀
+                </p>
               </div>
-              <div class="location__hours-row">
-                <span>Sabtu – Minggu</span>
-                <span>08.00 – 23.00</span>
+
+              <div class="promo__form" id="promoForm">
+
+                <div class="form__group">
+                  <label class="form__label" for="inputName" data-i18n="promo.nameLabel">
+                    Nama Lengkap
+                  </label>
+                  <input
+                    type="text"
+                    id="inputName"
+                    class="form__input"
+                    placeholder="Contoh: Budi Santoso"
+                    autocomplete="name"
+                  />
+                  <span class="form__error" id="errorName"></span>
+                </div>
+
+                <div class="form__group">
+                  <label class="form__label" for="inputEmail" data-i18n="promo.emailLabel">
+                    Alamat Email
+                  </label>
+                  <input
+                    type="email"
+                    id="inputEmail"
+                    class="form__input"
+                    placeholder="contoh@email.com"
+                    autocomplete="email"
+                  />
+                  <span class="form__error" id="errorEmail"></span>
+                </div>
+
+                <div class="form__group form__group--checkbox">
+                  <label class="form__checkbox-label" for="inputAgree">
+                    <input
+                      type="checkbox"
+                      id="inputAgree"
+                      class="form__checkbox"
+                    />
+                    <span class="form__checkbox-custom"></span>
+                    <span class="form__checkbox-text" data-i18n="promo.checkboxText">
+                      Saya setuju menerima info promo &
+                      penawaran dari Nussa Cafe
+                    </span>
+                  </label>
+                  <span class="form__error" id="errorAgree"></span>
+                </div>
+
+                <button
+                  class="btn btn-primary promo__submit-btn"
+                  id="submitBtn"
+                  type="button"
+                  data-i18n="promo.submitBtn"
+                >
+                  Daftar Gratis Sekarang 🎉
+                </button>
+
+                <p class="promo__privacy" data-i18n="promo.privacy">
+                  🔒 Data kamu aman. Tidak akan kami bagikan
+                  ke pihak manapun.
+                </p>
+
               </div>
-              <div class="location__hours-row location__hours-row--holiday">
-                <span>Hari Libur Nasional</span>
-                <span>09.00 – 21.00</span>
+
+            </div>
+
+            <!-- Success State -->
+            <div class="promo__success" id="promoSuccess">
+              <div class="promo__success-icon">🎉</div>
+              <h3 class="promo__success-title" data-i18n="promo.successTitle">
+                Yeay! Kamu Resmi Jadi Member Nussa!
+              </h3>
+              <p class="promo__success-desc" data-i18n="promo.successDesc">
+                Cek emailmu untuk mendapatkan
+                voucher diskon 20% pertamamu.
+              </p>
+              <div class="promo__success-badge" data-i18n="promo.successBadge">
+                Selamat Datang di Keluarga Nussa ☕
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+
+      <!-- ========================
+           TESTIMONIALS SECTION
+      ========================= -->
+      <section class="testimonials section section-alt" id="testimonials">
+        <div class="container">
+
+          <div class="section-header">
+            <span class="section-label" data-i18n="testimonials.label">Testimoni</span>
+            <h2 class="section-title" data-i18n="testimonials.title">Kata Mereka tentang Nussa</h2>
+            <p class="section-subtitle" data-i18n="testimonials.subtitle">
+              Lebih dari 500 pelanggan sudah merasakan
+              pengalaman terbaik di Nussa Cafe.
+            </p>
+
+            <div class="testimonials__overall">
+              <div class="testimonials__overall-score">4.9</div>
+              <div class="testimonials__overall-info">
+                <div class="testimonials__stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonials__overall-text" data-i18n="testimonials.overallText">
+                  Berdasarkan 200+ ulasan di Google
+                </p>
               </div>
             </div>
           </div>
-        </div>
 
-        <!-- Kontak -->
-        <div class="location__detail">
-          <div class="location__detail-icon">📞</div>
-          <div class="location__detail-content">
-            <strong class="location__detail-label">Hubungi Kami</strong>
-            <div class="location__contacts">
-              
-                href="https://wa.me/6281234567890"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="location__contact-link"
-              >
-                💬 WhatsApp: 0812-3456-7890
-              </a>
-              
-                href="tel:+6281234567890"
-                class="location__contact-link"
-              >
-                📞 Telepon: 0812-3456-7890
-              </a>
-              
-                href="mailto:hello@nussacafe.com"
-                class="location__contact-link"
-              >
-                📧 hello@nussacafe.com
-              </a>
+          <div class="testimonials__grid">
+
+            <div class="testimonials__card">
+              <div class="testimonials__card-stars">⭐⭐⭐⭐⭐</div>
+              <p class="testimonials__card-text" data-i18n="testimonials.review1">
+                "Nussa jadi tempat favorit buat ngerjain tugas.
+                WiFi-nya kencang banget, kopinya enak, dan
+                tempatnya nyaman. Bisa betah berjam-jam di sini
+                tanpa merasa diusir!"
+              </p>
+              <div class="testimonials__card-author">
+                <div class="testimonials__avatar">R</div>
+                <div class="testimonials__author-info">
+                  <strong class="testimonials__author-name">Rina Marlina</strong>
+                  <span class="testimonials__author-role" data-i18n="testimonials.role1">Mahasiswa UI</span>
+                </div>
+              </div>
             </div>
+
+            <div class="testimonials__card">
+              <div class="testimonials__card-stars">⭐⭐⭐⭐⭐</div>
+              <p class="testimonials__card-text" data-i18n="testimonials.review2">
+                "Nussa Signature Latte-nya beda dari kafe lain.
+                Ada rasa caramel dan sea salt yang bikin nagih.
+                Udah langganan tiap pagi sebelum kerja!"
+              </p>
+              <div class="testimonials__card-author">
+                <div class="testimonials__avatar">B</div>
+                <div class="testimonials__author-info">
+                  <strong class="testimonials__author-name">Budi Prasetyo</strong>
+                  <span class="testimonials__author-role" data-i18n="testimonials.role2">Software Engineer</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonials__card">
+              <div class="testimonials__card-stars">⭐⭐⭐⭐⭐</div>
+              <p class="testimonials__card-text" data-i18n="testimonials.review3">
+                "Croissant-nya fresh banget, dipanggang tiap pagi.
+                Dipaduin sama matcha latte = kombinasi sempurna
+                buat sarapan. Harganya juga ramah di kantong!"
+              </p>
+              <div class="testimonials__card-author">
+                <div class="testimonials__avatar">S</div>
+                <div class="testimonials__author-info">
+                  <strong class="testimonials__author-name">Sari Dewi</strong>
+                  <span class="testimonials__author-role" data-i18n="testimonials.role3">Graphic Designer</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonials__card">
+              <div class="testimonials__card-stars">⭐⭐⭐⭐⭐</div>
+              <p class="testimonials__card-text" data-i18n="testimonials.review4">
+                "Sering banget meeting online di sini.
+                Suasananya kondusif, tidak terlalu berisik,
+                dan stafnya ramah. Highly recommended buat
+                para remote worker!"
+              </p>
+              <div class="testimonials__card-author">
+                <div class="testimonials__avatar">A</div>
+                <div class="testimonials__author-info">
+                  <strong class="testimonials__author-name">Andi Firmansyah</strong>
+                  <span class="testimonials__author-role" data-i18n="testimonials.role4">Digital Marketer</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonials__card">
+              <div class="testimonials__card-stars">⭐⭐⭐⭐⭐</div>
+              <p class="testimonials__card-text" data-i18n="testimonials.review5">
+                "Dapet voucher ulang tahun dari Nussa,
+                langsung dicoba dan pelayanannya super ramah!
+                Program loyalty-nya juga worth it banget,
+                poin cepat terkumpul."
+              </p>
+              <div class="testimonials__card-author">
+                <div class="testimonials__avatar">D</div>
+                <div class="testimonials__author-info">
+                  <strong class="testimonials__author-name">Dina Kusuma</strong>
+                  <span class="testimonials__author-role" data-i18n="testimonials.role5">Pelajar SMA</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonials__card">
+              <div class="testimonials__card-stars">⭐⭐⭐⭐⭐</div>
+              <p class="testimonials__card-text" data-i18n="testimonials.review6">
+                "Buka dari pagi sampai malam, jadi bisa
+                mampir kapanpun. Brown Sugar Oat Latte-nya
+                jadi menu favorit saya. Konsisten enak
+                dari pertama kali coba sampai sekarang!"
+              </p>
+              <div class="testimonials__card-author">
+                <div class="testimonials__avatar">F</div>
+                <div class="testimonials__author-info">
+                  <strong class="testimonials__author-name">Fajar Nugroho</strong>
+                  <span class="testimonials__author-role" data-i18n="testimonials.role6">Freelance Writer</span>
+                </div>
+              </div>
+            </div>
+
           </div>
+
+        </div>
+      </section>
+
+
+      <!-- ========================
+           CTA FINAL SECTION
+      ========================= -->
+      <section class="cta-final section" id="cta">
+        <div class="container">
+
+          <div class="cta-final__card">
+
+            <div class="cta-final__decoration cta-final__decoration--left">☕</div>
+            <div class="cta-final__decoration cta-final__decoration--right">🍞</div>
+
+            <div class="cta-final__content">
+
+              <span class="cta-final__label" data-i18n="cta.label">Tunggu Apa Lagi?</span>
+
+              <h2 class="cta-final__title" data-i18n="cta.title">
+                Kopi Terbaikmu Sudah Menunggu
+              </h2>
+
+              <p class="cta-final__subtitle" data-i18n="cta.subtitle">
+                Kunjungi Nussa Cafe hari ini dan rasakan
+                sendiri pengalaman ngopi yang berbeda.
+                Tunjukkan halaman ini untuk dapat
+                diskon 10% di kunjungan pertama!
+              </p>
+
+              <div class="cta-final__actions">
+                <a href="#location" class="btn btn-primary cta-final__btn" data-i18n="cta.btn1">
+                  📍 Kunjungi Kami Sekarang
+                </a>
+                <a
+                  href="https://wa.me/6281234567890"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn cta-final__btn-wa"
+                  data-i18n="cta.btn2"
+                >
+                  💬 Chat via WhatsApp
+                </a>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+
+      <!-- ========================
+           LOCATION SECTION
+      ========================= -->
+      <section class="location section section-alt" id="location">
+        <div class="container location__container">
+
+          <div class="location__info">
+
+            <span class="section-label" data-i18n="location.label">Lokasi Kami</span>
+            <h2 class="location__title" data-i18n="location.title">Temukan Nussa Cafe</h2>
+
+            <div class="location__detail">
+              <div class="location__detail-icon">📍</div>
+              <div class="location__detail-content">
+                <strong class="location__detail-label" data-i18n="location.addressLabel">Alamat</strong>
+                <p class="location__detail-text" data-i18n="location.addressText">
+                  Jl. Merdeka No. 88, Kelurahan Bahagia,
+                  Kecamatan Sejahtera, Kota Nussa 12345
+                </p>
+              </div>
+            </div>
+
+            <div class="location__detail">
+              <div class="location__detail-icon">🕐</div>
+              <div class="location__detail-content">
+                <strong class="location__detail-label" data-i18n="location.hoursLabel">Jam Operasional</strong>
+                <div class="location__hours">
+                  <div class="location__hours-row">
+                    <span data-i18n="location.hours1Day">Senin – Jumat</span>
+                    <span>07.00 – 22.00</span>
+                  </div>
+                  <div class="location__hours-row">
+                    <span data-i18n="location.hours2Day">Sabtu – Minggu</span>
+                    <span>08.00 – 23.00</span>
+                  </div>
+                  <div class="location__hours-row location__hours-row--holiday">
+                    <span data-i18n="location.hours3Day">Hari Libur Nasional</span>
+                    <span>09.00 – 21.00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="location__detail">
+              <div class="location__detail-icon">📞</div>
+              <div class="location__detail-content">
+                <strong class="location__detail-label" data-i18n="location.contactLabel">Hubungi Kami</strong>
+                <div class="location__contacts">
+                  <a
+                    href="https://wa.me/6281234567890"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="location__contact-link"
+                  >
+                    💬 WhatsApp: 0812-3456-7890
+                  </a>
+                  <a
+                    href="tel:+6281234567890"
+                    class="location__contact-link"
+                  >
+                    📞 Telepon: 0812-3456-7890
+                  </a>
+                  <a
+                    href="mailto:hello@nussacafe.com"
+                    class="location__contact-link"
+                  >
+                    📧 hello@nussacafe.com
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="location__status">
+              <span class="location__status-dot"></span>
+              <span class="location__status-text" data-i18n="location.status">Buka Sekarang</span>
+            </div>
+
+          </div>
+
+          <div class="location__map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322283!2d106.8195613!3d-6.194741!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMTEnNDEuMSJTIDEwNsKwNDknMTAuNCJF!5e0!3m2!1sid!2sid!4v1234567890"
+              class="location__iframe"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Lokasi Nussa Cafe di Google Maps"
+            ></iframe>
+          </div>
+
+        </div>
+      </section>
+
+
+      <!-- ========================
+           FOOTER
+      ========================= -->
+      <footer class="footer" id="footer">
+
+        <div class="container footer__top">
+
+          <!-- Kolom 1: Brand -->
+          <div class="footer__col footer__col--brand">
+
+            <a href="#" class="footer__logo">
+              <div class="footer__logo-icon">☕</div>
+              <div class="footer__logo-text">
+                <span class="footer__logo-name">Nussa</span>
+                <span class="footer__logo-tagline">Cafe & Eatery</span>
+              </div>
+            </a>
+
+            <p class="footer__tagline" data-i18n="footer.tagline">
+              Tempat di mana setiap tegukan
+              membawa kehangatan dan setiap
+              momen terasa lebih bermakna.
+            </p>
+
+            <div class="footer__socials">
+              <a href="#" class="footer__social-link" aria-label="Instagram Nussa Cafe" target="_blank" rel="noopener noreferrer">📸</a>
+              <a href="#" class="footer__social-link" aria-label="TikTok Nussa Cafe" target="_blank" rel="noopener noreferrer">🎵</a>
+              <a href="#" class="footer__social-link" aria-label="Facebook Nussa Cafe" target="_blank" rel="noopener noreferrer">👤</a>
+              <a href="https://wa.me/6281234567890" class="footer__social-link" aria-label="WhatsApp Nussa Cafe" target="_blank" rel="noopener noreferrer">💬</a>
+            </div>
+
+          </div>
+
+          <!-- Kolom 2: Navigasi -->
+          <div class="footer__col">
+            <h4 class="footer__col-title" data-i18n="footer.nav">Navigasi</h4>
+            <ul class="footer__links">
+              <li><a href="#home" class="footer__link" data-i18n="footer.linkHome">Beranda</a></li>
+              <li><a href="#about" class="footer__link" data-i18n="footer.linkAbout">Tentang Kami</a></li>
+              <li><a href="#menu" class="footer__link" data-i18n="footer.linkMenu">Menu</a></li>
+              <li><a href="#promo" class="footer__link" data-i18n="footer.linkPromo">Promo</a></li>
+              <li><a href="#testimonials" class="footer__link" data-i18n="footer.linkTestimonials">Testimoni</a></li>
+              <li><a href="#location" class="footer__link" data-i18n="footer.linkLocation">Lokasi</a></li>
+            </ul>
+          </div>
+
+          <!-- Kolom 3: Menu Populer -->
+          <div class="footer__col">
+            <h4 class="footer__col-title" data-i18n="footer.popularMenu">Menu Populer</h4>
+            <ul class="footer__links">
+              <li><a href="#menu" class="footer__link">Nussa Signature Latte</a></li>
+              <li><a href="#menu" class="footer__link">Matcha Latte</a></li>
+              <li><a href="#menu" class="footer__link">Brown Sugar Oat Latte</a></li>
+              <li><a href="#menu" class="footer__link">Iced Americano</a></li>
+              <li><a href="#menu" class="footer__link">Butter Croissant</a></li>
+              <li><a href="#menu" class="footer__link">Strawberry Smoothie</a></li>
+            </ul>
+          </div>
+
+          <!-- Kolom 4: Kontak -->
+          <div class="footer__col">
+            <h4 class="footer__col-title" data-i18n="footer.contact">Hubungi Kami</h4>
+            <ul class="footer__contacts">
+
+              <li class="footer__contact">
+                <span class="footer__contact-icon">📍</span>
+                <span class="footer__contact-text" data-i18n="footer.address">
+                  Jl. Merdeka No. 88,
+                  Kota Nussa 12345
+                </span>
+              </li>
+
+              <li class="footer__contact">
+                <span class="footer__contact-icon">🕐</span>
+                <span class="footer__contact-text" data-i18n="footer.hours">
+                  Senin – Jumat: 07.00 – 22.00
+                  Sabtu – Minggu: 08.00 – 23.00
+                </span>
+              </li>
+
+              <li class="footer__contact">
+                <span class="footer__contact-icon">💬</span>
+                <a href="https://wa.me/6281234567890" class="footer__contact-link" target="_blank" rel="noopener noreferrer">
+                  0812-3456-7890
+                </a>
+              </li>
+
+              <li class="footer__contact">
+                <span class="footer__contact-icon">📧</span>
+                <a href="mailto:hello@nussacafe.com" class="footer__contact-link">
+                  hello@nussacafe.com
+                </a>
+              </li>
+
+            </ul>
+          </div>
+
         </div>
 
-        <!-- Status buka sekarang -->
-        <div class="location__status">
-          <span class="location__status-dot"></span>
-          <span class="location__status-text">Buka Sekarang</span>
+        <div class="footer__divider"></div>
+
+        <div class="container footer__bottom">
+          <p class="footer__copyright" data-i18n="footer.copyright">
+            © 2026 Nussa Cafe & Eatery. All rights reserved.
+          </p>
+          <p class="footer__credit" data-i18n="footer.credit">
+            Made with ❤️ for coffee lovers everywhere
+          </p>
         </div>
 
-      </div>
+      </footer>
 
-      <!-- Kanan: Maps -->
-      <div class="location__map">
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322283!2d106.8195613!3d-6.194741!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMTEnNDEuMSJTIDEwNsKwNDknMTAuNCJF!5e0!3m2!1sid!2sid!4v1234567890"
-          class="location__iframe"
-          allowfullscreen=""
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-          title="Lokasi Nussa Cafe di Google Maps"
-        ></iframe>
-      </div>
-
-    </div>
-  </section>
-
-</main>
+    </main>
 
     <script src="js/main.js"></script>
   </body>

@@ -14,7 +14,6 @@
 
 **[→ Lihat Website Live](https://NdoroSugeng.github.io/nussa-cafe)**
 
-> Ganti link di atas dengan URL GitHub Pages kamu yang sebenarnya.
 
 ---
 
